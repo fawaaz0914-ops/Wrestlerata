@@ -42,16 +42,23 @@ body {
 
 /* الهيدر الأحمر */
 .hero {
-    background: linear-gradient(135deg, #b00000, #3c0000);
-    padding: 16px 20px 22px;
+    padding: 0;               /* ما نبي مسافات حول الصورة */
+    background: #000000;      /* خلفية بسيطة (ما راح تبان كثير) */
 }
 
-/* مصارعة | حوار */
+
+/* حوار مصارع */
 .tag-row {
     display: flex;
     justify-content: space-between;
     margin-bottom: 12px;
 }
+
+.hero-img {
+    width: 100%;
+    display: block;
+}
+
 
 .tag {
     padding: 6px 14px;
@@ -142,4 +149,29 @@ body {
 /* تأثير الهوفر */
 .btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.9
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.9);
+}
+
+/* شريط كود الخصم */
+.promo {
+    margin-top: 18px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 0.9rem;
+   
+}
+
+/* تمييز الكود */
+.promo span {
+    font-weight: 800;
+    font-size: 1rem;
+    color: #ffe45e;
+}
+
+/* سطر اسم المتجر */
+.promo .store-name {
+    margin-top: 4px;
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
